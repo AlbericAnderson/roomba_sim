@@ -1,0 +1,37 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>create_gazebo</name>
+  <version>0.0.0</version>
+  <description>Gazebo simulator for the iRobot Create platform</description>
+
+  <maintainer email="nnaraindev@gmail.com">Natesh Narain</maintainer>
+  <author email="nnaraindev@gmail.com">Natesh Narain</author>
+
+  <license>BSD</license>
+
+  <buildtool_depend>ament_cmake</buildtool_depend>
+
+  <depend>create_msgs</depend>
+  <depend>rclcpp</depend>
+  <depend>std_msgs</depend>
+  <depend>nav_msgs</depend>
+  <depend>tf2</depend>
+  <depend>tf2_ros</depend>
+
+  <!-- Gazebo Harmonic dependencies -->
+  <depend>ros_gz</depend>           <!-- meta-package for bridge and sim -->
+  <depend>gz_sim</depend>
+  <depend>gz_transport</depend>
+  <depend>gz_msgs</depend>
+
+  <!-- Optional: navigation stack (if used) -->
+  <depend>create_navigation</depend>
+
+  <exec_depend>create_description</exec_depend>
+
+  <export>
+    <build_type>ament_cmake</build_type>
+    <ros_gz_bridge plugin_path="${prefix}/lib"/>
+    <ros_gz_bridge gazebo_model_path="${prefix}/models"/>
+  </export>
+</package>

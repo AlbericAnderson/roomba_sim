@@ -1,0 +1,10 @@
+# Colcon / ROS 2 workspace
+build/
+install/
+log/
+
+# IDE and editor
+.vscode/
+
+# Local backup
+backup/

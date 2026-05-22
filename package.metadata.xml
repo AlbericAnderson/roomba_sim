@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<!--
+  Repository metadata only — not used by colcon or any build system.
+  Rename from package.xml so this file is not treated as a ROS package manifest.
+-->
+<package format="3">
+  <name>roomba_sim</name>
+  <version>0.0.0</version>
+  <description>
+    ROS 2 simulation environment for the iRobot Create (Roomba Create 2) robot:
+    Gazebo Harmonic maze world, ros_gz bridge, and cmd_vel teleoperation.
+    Migrated from ROS 1 and Gazebo Classic to ROS 2 Jazzy and Gazebo Harmonic.
+  </description>
+
+  <maintainer email="sejoawalan@gmail.com">Anderson Awolossou</maintainer>
+  <author email="sejoawalan@gmail.com">Anderson Awolossou</author>
+
+  <license>BSD</license>
+</package>
