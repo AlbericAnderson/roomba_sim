@@ -76,7 +76,7 @@ roomba_sim/
 ```bash
 cd ~/path/to/roomba_sim
 rosdep install --from-paths src --ignore-src -r -y
-colcon build --symlink-install
+colcon build --merge-install
 source install/setup.bash
 ```
 
